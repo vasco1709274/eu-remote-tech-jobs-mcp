@@ -1,0 +1,43 @@
+{
+  "name": "eu-remote-tech-jobs-mcp",
+  "version": "1.0.0",
+  "description": "Zero-proxy Apify Standby MCP Server & Actor for live EU remote tech jobs across Remotive, Arbeitnow, Greenhouse, Lever, and Ashby.",
+  "type": "module",
+  "main": "dist/src/main.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/src/main.js",
+    "start:standby": "APIFY_META_ORIGIN=STANDBY node dist/src/main.js",
+    "test:unit": "npm run build && node --test dist/tests/unit.test.js",
+    "test:integration": "npm run build && node --test dist/tests/integration.test.js",
+    "test": "npm run build && node --test dist/tests/unit.test.js dist/tests/integration.test.js",
+    "typecheck": "tsc --noEmit"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "apify",
+    "apify-actor",
+    "eu-remote-jobs",
+    "tech-jobs",
+    "greenhouse",
+    "lever",
+    "ashby",
+    "remotive",
+    "arbeitnow"
+  ],
+  "author": "Vasco Amaral (vasco1709274)",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.12.0",
+    "apify": "^3.4.0",
+    "zod": "^3.25.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.15.0",
+    "typescript": "^5.8.0"
+  }
+}

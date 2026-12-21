@@ -1,0 +1,31 @@
+{
+  "pricingModel": "PAY_PER_EVENT",
+  "primaryEvent": "job-search-query",
+  "recommendedEvents": [
+    {
+      "eventName": "apify-actor-start",
+      "title": "Actor start (synthetic)",
+      "description": "Charged once when a standard Actor run or cold Standby container starts.",
+      "recommendedPriceUsd": 0.005
+    },
+    {
+      "eventName": "job-search-query",
+      "title": "EU remote job search query (Primary Event)",
+      "description": "Live multi-source search across Remotive, Arbeitnow, Greenhouse, and Ashby with deduplication and EUR salary normalization.",
+      "recommendedPriceUsd": 0.01,
+      "isPrimary": true
+    },
+    {
+      "eventName": "company-roles-lookup",
+      "title": "Company ATS board lookup",
+      "description": "Direct live fetch of open roles from a company's public Greenhouse, Lever, or Ashby board.",
+      "recommendedPriceUsd": 0.005
+    },
+    {
+      "eventName": "market-summary",
+      "title": "EU remote tech market summary",
+      "description": "Live aggregate hiring statistics: top skills, EUR salary percentiles, and newest roles.",
+      "recommendedPriceUsd": 0.015
+    }
+  ]
+}

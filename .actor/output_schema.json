@@ -1,0 +1,16 @@
+{
+  "actorOutputSchemaVersion": 1,
+  "title": "EU Remote Tech Jobs Output",
+  "properties": {
+    "jobs": {
+      "type": "string",
+      "title": "Matched EU Remote Tech Jobs (Dataset)",
+      "template": "{{links.apiDefaultDatasetUrl}}/items"
+    },
+    "summary": {
+      "type": "string",
+      "title": "Full JSON Response (Key-Value Store OUTPUT)",
+      "template": "{{links.apiDefaultKeyValueStoreUrl}}/records/OUTPUT"
+    }
+  }
+}

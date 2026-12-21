@@ -1,0 +1,134 @@
+{
+  "title": "EU Remote Tech Jobs Input",
+  "description": "Run as a standard Apify Actor to push structured EU remote tech jobs or market stats to the Dataset, or connect via Standby MCP at /mcp.",
+  "type": "object",
+  "schemaVersion": 1,
+  "properties": {
+    "mode": {
+      "title": "Run Mode",
+      "type": "string",
+      "description": "Choose whether to search EU remote jobs, inspect a specific company's ATS board, or compute a live market summary.",
+      "enum": [
+        "search",
+        "company_roles",
+        "market_summary"
+      ],
+      "enumTitles": [
+        "Search EU Remote Jobs",
+        "Company ATS Open Roles",
+        "EU Remote Market Summary"
+      ],
+      "default": "search",
+      "editor": "select"
+    },
+    "query": {
+      "title": "Search Query",
+      "type": "string",
+      "description": "Free-text search terms (e.g. 'senior typescript', 'kubernetes', 'ai engineer').",
+      "editor": "textfield",
+      "prefill": "typescript"
+    },
+    "skills": {
+      "title": "Required Skills",
+      "type": "array",
+      "description": "List of required skills/technologies (e.g. ['TypeScript', 'PostgreSQL']).",
+      "editor": "stringList",
+      "items": {
+        "type": "string"
+      }
+    },
+    "roleCategory": {
+      "title": "Role Category",
+      "type": "string",
+      "description": "Filter by normalized engineering/tech role category.",
+      "enum": [
+        "all",
+        "backend",
+        "frontend",
+        "fullstack",
+        "devops-infra",
+        "data-ai",
+        "mobile",
+        "security",
+        "product-design",
+        "qa-testing",
+        "engineering-management",
+        "other"
+      ],
+      "default": "all",
+      "editor": "select"
+    },
+    "minSalaryEur": {
+      "title": "Minimum Salary (EUR/year)",
+      "type": "integer",
+      "description": "Minimum annual salary normalized to EUR (only matches roles that disclose compensation).",
+      "minimum": 0,
+      "editor": "number"
+    },
+    "visaSponsorship": {
+      "title": "Visa Sponsorship Only",
+      "type": "boolean",
+      "description": "Return only roles that explicitly mention visa sponsorship.",
+      "default": false,
+      "editor": "checkbox"
+    },
+    "sources": {
+      "title": "Job Sources",
+      "type": "array",
+      "description": "Subset of sources to query (leave empty to query all verified sources).",
+      "editor": "stringList",
+      "items": {
+        "type": "string",
+        "enum": [
+          "remotive",
+          "arbeitnow",
+          "greenhouse",
+          "ashby",
+          "lever"
+        ]
+      }
+    },
+    "limit": {
+      "title": "Max Results",
+      "type": "integer",
+      "description": "Maximum number of jobs to return (1–100).",
+      "minimum": 1,
+      "maximum": 100,
+      "default": 25,
+      "editor": "number"
+    },
+    "ats": {
+      "title": "ATS Provider (company_roles mode)",
+      "type": "string",
+      "description": "Public ATS hosting the target company's board.",
+      "enum": [
+        "greenhouse",
+        "lever",
+        "ashby"
+      ],
+      "editor": "select"
+    },
+    "boardSlug": {
+      "title": "Company Board Slug (company_roles mode)",
+      "type": "string",
+      "description": "Public board slug (e.g. 'gitlab', 'grafanalabs', 'linear', 'posthog', 'supabase', 'n8n').",
+      "editor": "textfield"
+    },
+    "euRemoteOnly": {
+      "title": "EU Remote Only (company_roles mode)",
+      "type": "boolean",
+      "description": "Filter company board roles to EU/EMEA/Worldwide remote-eligible positions.",
+      "default": false,
+      "editor": "checkbox"
+    },
+    "daysWindow": {
+      "title": "Recency Window in Days (market_summary mode)",
+      "type": "integer",
+      "description": "Number of days to count newly posted EU remote roles (default 7).",
+      "minimum": 1,
+      "maximum": 90,
+      "default": 7,
+      "editor": "number"
+    }
+  }
+}

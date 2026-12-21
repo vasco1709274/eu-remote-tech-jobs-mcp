@@ -1,0 +1,19 @@
+{
+  "actorSpecification": 1,
+  "name": "eu-remote-tech-jobs-mcp",
+  "title": "EU Remote Tech Jobs MCP Server",
+  "description": "Zero-proxy Apify Standby MCP Server & Actor for live EU-eligible remote tech jobs across Remotive, Arbeitnow, Greenhouse, Lever, and Ashby with EUR salary normalization and market analytics.",
+  "version": "1.0",
+  "buildTag": "latest",
+  "usesStandbyMode": true,
+  "webServerMcpPath": "/mcp",
+  "minMemoryMbytes": 256,
+  "maxMemoryMbytes": 256,
+  "dockerfile": "../Dockerfile",
+  "readme": "../README.md",
+  "input": "./input_schema.json",
+  "output": "./output_schema.json",
+  "storages": {
+    "dataset": "./dataset_schema.json"
+  }
+}

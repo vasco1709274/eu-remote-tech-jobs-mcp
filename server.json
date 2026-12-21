@@ -1,0 +1,17 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.vasco1709274/eu-remote-tech-jobs-mcp",
+  "title": "EU Remote Tech Jobs MCP Server",
+  "description": "Live EU-eligible remote tech jobs search, direct Greenhouse/Lever/Ashby company board lookups, and EUR salary market analytics via Streamable HTTP MCP.",
+  "repository": {
+    "url": "https://github.com/vasco1709274/eu-remote-tech-jobs-mcp",
+    "source": "github"
+  },
+  "version": "1.0.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://<YOUR_APIFY_USERNAME>--eu-remote-tech-jobs-mcp.apify.actor/mcp"
+    }
+  ]
+}

@@ -1,0 +1,123 @@
+{
+  "actorSpecification": 1,
+  "fields": {
+    "type": "object",
+    "properties": {
+      "title": {
+        "type": "string",
+        "title": "Job Title"
+      },
+      "company": {
+        "type": "string",
+        "title": "Company"
+      },
+      "source": {
+        "type": "string",
+        "title": "Source"
+      },
+      "locationRaw": {
+        "type": "string",
+        "title": "Location / Timezone"
+      },
+      "remoteScope": {
+        "type": "string",
+        "title": "Remote Scope"
+      },
+      "roleCategory": {
+        "type": "string",
+        "title": "Category"
+      },
+      "minSalaryEur": {
+        "type": "integer",
+        "title": "Min Salary (EUR)"
+      },
+      "maxSalaryEur": {
+        "type": "integer",
+        "title": "Max Salary (EUR)"
+      },
+      "skills": {
+        "type": "array",
+        "title": "Skills",
+        "items": {
+          "type": "string"
+        }
+      },
+      "visaSponsorship": {
+        "type": "string",
+        "title": "Visa Sponsorship"
+      },
+      "postedAt": {
+        "type": "string",
+        "title": "Posted At"
+      },
+      "url": {
+        "type": "string",
+        "title": "Job URL"
+      }
+    }
+  },
+  "views": {
+    "overview": {
+      "title": "EU Remote Tech Jobs",
+      "transformation": {
+        "fields": [
+          "title",
+          "company",
+          "source",
+          "locationRaw",
+          "roleCategory",
+          "minSalaryEur",
+          "maxSalaryEur",
+          "skills",
+          "postedAt",
+          "url"
+        ]
+      },
+      "display": {
+        "component": "table",
+        "properties": {
+          "title": {
+            "label": "Role",
+            "format": "text"
+          },
+          "company": {
+            "label": "Company",
+            "format": "text"
+          },
+          "source": {
+            "label": "Source",
+            "format": "text"
+          },
+          "locationRaw": {
+            "label": "Location",
+            "format": "text"
+          },
+          "roleCategory": {
+            "label": "Category",
+            "format": "text"
+          },
+          "minSalaryEur": {
+            "label": "Min EUR",
+            "format": "number"
+          },
+          "maxSalaryEur": {
+            "label": "Max EUR",
+            "format": "number"
+          },
+          "skills": {
+            "label": "Skills",
+            "format": "array"
+          },
+          "postedAt": {
+            "label": "Posted",
+            "format": "date"
+          },
+          "url": {
+            "label": "Apply / Source URL",
+            "format": "link"
+          }
+        }
+      }
+    }
+  }
+}
