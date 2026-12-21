@@ -3,6 +3,8 @@
 <!-- Glama badge (replace URL slug once listed on glama.ai for awesome-mcp-servers PR eligibility) -->
 [![Glama MCP Server](https://glama.ai/mcp/servers/eu-remote-tech-jobs-mcp/badge)](https://glama.ai/mcp/servers)
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-vasco1709274-eu-remote-tech-jobs-mcp-78388acd/badge.svg)](https://www.tensorblock.co/mcp/servers/github-vasco1709274-eu-remote-tech-jobs-mcp-78388acd)
+
 **Zero-proxy, sub-second EU Remote Tech Jobs MCP Server & Apify Actor** built for AI agents (Claude, Cursor, Windsurf, OpenAI, n8n, LangGraph) and automated recruiting/job-search workflows.
 
 Queries live public JSON APIs across **Remotive**, **Arbeitnow**, and curated EU-hiring **Greenhouse**, **Lever**, and **Ashby** company job boards — with automatic deduplication, **EUR salary normalization**, EU/EMEA remote eligibility filtering, skill extraction, and a 10-minute in-memory TTL cache that stays comfortably under **256 MB RAM**.
